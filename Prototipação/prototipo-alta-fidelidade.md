@@ -7,6 +7,7 @@ O protótipo do **ScrumMaromba** foi desenvolvido no Figma com base nos requisit
 - [Abrir arquivo Figma Design](https://www.figma.com/design/81IJz4VClXRSzifefjseaS/ScrumMaromba?node-id=37-1024)
 - [Executar protótipo mobile](https://www.figma.com/proto/81IJz4VClXRSzifefjseaS/ScrumMaromba?node-id=19-1015&starting-point-node-id=19%3A1015&scaling=scale-down)
 - [Executar protótipo desktop](https://www.figma.com/proto/81IJz4VClXRSzifefjseaS/ScrumMaromba?node-id=19-898&starting-point-node-id=19%3A898&scaling=scale-down)
+- [Apresentação do protótipo](https://youtu.be/GBFM7Xw7yoY)
 
 ## Organização
 
